@@ -27,8 +27,8 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@alexanderfortin/semantic-release-keep-a-changelog": "^0.6.4",
-    "@biomejs/biome": "^2.6.9",
+    "@alexanderfortin/semantic-release-keep-a-changelog": "^0.6.5",
+    "@biomejs/biome": "^2.6.10",
     "@semantic-release/commit-analyzer": "^13.0.1",
     "@semantic-release/exec": "^7.1.0",
     "@semantic-release/git": "^11.0.1",
@@ -41,7 +41,7 @@
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "^1.7.0"
+    "@earendil-works/pi-coding-agent": "^1.8.0"
   },
   "publishConfig": {
     "access": "public"
